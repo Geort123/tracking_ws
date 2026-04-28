@@ -1,0 +1,4 @@
+numpy
+opencv-python>=4.5.0
+setuptools==65.5.0
+ultralytics>=8.0.0

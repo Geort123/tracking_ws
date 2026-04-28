@@ -1,0 +1,13 @@
+package.xml
+setup.cfg
+setup.py
+multi_object_tracker/__init__.py
+multi_object_tracker/tracker_node.py
+multi_object_tracker.egg-info/PKG-INFO
+multi_object_tracker.egg-info/SOURCES.txt
+multi_object_tracker.egg-info/dependency_links.txt
+multi_object_tracker.egg-info/entry_points.txt
+multi_object_tracker.egg-info/not-zip-safe
+multi_object_tracker.egg-info/requires.txt
+multi_object_tracker.egg-info/top_level.txt
+resource/multi_object_tracker

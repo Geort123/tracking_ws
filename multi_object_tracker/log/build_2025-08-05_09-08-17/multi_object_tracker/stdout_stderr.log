@@ -1,0 +1,25 @@
+running develop
+running egg_info
+creating multi_object_tracker.egg-info
+writing multi_object_tracker.egg-info/PKG-INFO
+writing dependency_links to multi_object_tracker.egg-info/dependency_links.txt
+writing entry points to multi_object_tracker.egg-info/entry_points.txt
+writing requirements to multi_object_tracker.egg-info/requires.txt
+writing top-level names to multi_object_tracker.egg-info/top_level.txt
+writing manifest file 'multi_object_tracker.egg-info/SOURCES.txt'
+reading manifest file 'multi_object_tracker.egg-info/SOURCES.txt'
+writing manifest file 'multi_object_tracker.egg-info/SOURCES.txt'
+running build_ext
+Creating /home/admin/tracking_ws/src/multi_object_tracker/install/multi_object_tracker/lib/python3.12/site-packages/multi-object-tracker.egg-link (link to .)
+Installing tracker_node script to /home/admin/tracking_ws/src/multi_object_tracker/install/multi_object_tracker/lib/multi_object_tracker
+Installing yolo_detector script to /home/admin/tracking_ws/src/multi_object_tracker/install/multi_object_tracker/lib/multi_object_tracker
+
+Installed /home/admin/tracking_ws/src/multi_object_tracker/build/multi_object_tracker
+running symlink_data
+creating /home/admin/tracking_ws/src/multi_object_tracker/install/multi_object_tracker/share/ament_index
+creating /home/admin/tracking_ws/src/multi_object_tracker/install/multi_object_tracker/share/ament_index/resource_index
+creating /home/admin/tracking_ws/src/multi_object_tracker/install/multi_object_tracker/share/ament_index/resource_index/packages
+symbolically linking /home/admin/tracking_ws/src/multi_object_tracker/build/multi_object_tracker/resource/multi_object_tracker -> /home/admin/tracking_ws/src/multi_object_tracker/install/multi_object_tracker/share/ament_index/resource_index/packages
+symbolically linking /home/admin/tracking_ws/src/multi_object_tracker/build/multi_object_tracker/package.xml -> /home/admin/tracking_ws/src/multi_object_tracker/install/multi_object_tracker/share/multi_object_tracker
+creating /home/admin/tracking_ws/src/multi_object_tracker/install/multi_object_tracker/share/multi_object_tracker/models
+creating /home/admin/tracking_ws/src/multi_object_tracker/install/multi_object_tracker/share/multi_object_tracker/configs

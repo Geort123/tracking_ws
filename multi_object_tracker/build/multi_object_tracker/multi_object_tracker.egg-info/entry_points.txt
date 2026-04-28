@@ -1,0 +1,3 @@
+[console_scripts]
+tracker_node = multi_object_tracker.tracker_node:main
+yolo_detector = multi_object_tracker.yolo_detector:main
